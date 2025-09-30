@@ -13,6 +13,7 @@ export default defineConfig([
     extends: [
       ...eslintConfigWonka.full,
       js.configs.recommended,
+      tseslint.configs.recommended,
       reactHooks.configs['recommended-latest'],
       reactRefresh.configs.vite,
     ],
