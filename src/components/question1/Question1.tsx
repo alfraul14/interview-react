@@ -25,11 +25,12 @@ export const Question1 = () => {
 	};
 
 	return (
-		<div>
+		<div className="container">
 			<h1>Question1</h1>
-			<button onClick={() => setCount((c) => c + 1)}>Incrementar ({count})</button>
-			<FetchButton onFetch={fetchData} />
-
+			<div className="buttonGroups">
+				<button onClick={() => setCount((c) => c + 1)}>Incrementar ({count})</button>
+				<FetchButton onFetch={fetchData} />
+			</div>
 			<pre>{quote ? JSON.stringify(quote, null, 2) : "Cargando..."}</pre>
 		</div>
 	);
