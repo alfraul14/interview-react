@@ -1,12 +1,17 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 
-import App from "./App.tsx";
+import { Question1 } from "./components/question1/Question1.tsx";
 
 import "./index.css";
 
-createRoot(document.getElementById("root")!).render(
+const rootEl = document.getElementById("root");
+if (!rootEl) {
+	throw new Error("No se encontró el elemento root");
+}
+
+createRoot(rootEl).render(
 	<StrictMode>
-		<App />
+		<Question1 />
 	</StrictMode>,
 );
