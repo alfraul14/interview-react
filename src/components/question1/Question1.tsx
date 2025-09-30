@@ -1,7 +1,5 @@
 import { useState } from "react";
 
-import "./app.css";
-
 type Quote = { quote: string; author: string };
 
 const FetchButton = ({ onFetch }: { onFetch: () => void }) => {
